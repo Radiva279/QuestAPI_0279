@@ -1,4 +1,4 @@
-package com.example.prak11.ui.theme
+package com.example.mydatasiswa.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

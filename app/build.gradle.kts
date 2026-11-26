@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.prak11"
+    namespace = "com.example.mydatasiswa"
     compileSdk {
         version = release(37)
     }

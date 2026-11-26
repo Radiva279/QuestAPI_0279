@@ -1,6 +1,5 @@
-package com.example.prak11.ui.theme
+package com.example.mydatasiswa.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
