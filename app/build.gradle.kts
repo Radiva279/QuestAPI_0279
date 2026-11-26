@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.prak11"
+        applicationId = "com.example.mydatasiswa"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
