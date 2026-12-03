@@ -1,9 +1,7 @@
-package com.example.mydatasiswa
+package com.example.mydatasiswa.repositori
 
 import android.app.Application
 import com.example.mydatasiswa.apiservice.ServiceApiSiswa
-import com.example.mydatasiswa.repository.JaringanRepositoryDataSiswa
-import com.example.mydatasiswa.repository.RepositoryDataSiswa
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
 import kotlinx.serialization.json.Json
 import okhttp3.MediaType.Companion.toMediaType
@@ -15,7 +13,7 @@ interface ContainerApp {
 
 class DefaultContainerApp : ContainerApp {
 
-    private val baseurl = "http://10.0.2.2/umyTI/"
+    private val baseurl = "http://192.168.101.18/umyTI/"
 
     private val retrofit: Retrofit = Retrofit.Builder()
         .baseUrl(baseurl)
